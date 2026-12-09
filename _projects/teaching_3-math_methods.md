@@ -89,6 +89,7 @@ Esta disciplina introduz as bases matemáticas fundamentais para modelagem e an�
 - [Aula 7](https://drive.google.com/uc?export=download&id=1AQCM-Ic_ebrLwPQjooeqgqpbQaaO8f3D){:target="\_blank" rel="noopener noreferrer"}
 - [Aula 8](https://drive.google.com/uc?export=download&id=1c-JdPTdQjNNEA2d7Wr8gnFgtVrpytRPb){:target="\_blank" rel="noopener noreferrer"}
 - [Aula 9](https://drive.google.com/uc?export=download&id=1obtmtUV-XgpScgEhNU2wgeKtkWmXhoFZ){:target="\_blank" rel="noopener noreferrer"}
+- [Aula 10](https://drive.google.com/uc?export=download&id=1D1k8UlGVriFJquA2V3Rj3Cm3Nbq5kdpt){:target="\_blank" rel="noopener noreferrer"}
 
 #### **Listas de Exercício**
 
